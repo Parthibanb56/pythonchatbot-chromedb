@@ -1,0 +1,23 @@
+# Streamlit for UI
+streamlit
+
+# Pandas for CSV handling
+pandas
+
+# ChromaDB for vector storage and similarity search
+chromadb
+
+# Local LLM interface
+ollama
+
+
+ollama pull nomic-embed-text
+ollama pull mixtral
+
+# Embedding model for converting text to vectors
+sentence-transformers
+
+# Optional: if you plan to expose via ngrok
+pyngrok
+
+
